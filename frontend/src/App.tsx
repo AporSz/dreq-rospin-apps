@@ -4,7 +4,7 @@ import { NdviChart, RegionMap, SummaryTiles } from './components'
 import type { NdviSeries, Region, Source } from './types'
 import './App.css'
 
-const COVER_LABEL: Record<string, string> = { cropland: 'Farmland', forest: 'Forest', wetland: 'Wetland' }
+const COVER_LABEL: Record<string, string> = { cropland: 'Farmland', forest: 'Forest', wetland: 'Wetland', urban: 'Urban' }
 
 export default function App() {
   const [regions, setRegions] = useState<Region[]>([])

@@ -3,6 +3,8 @@
 from .models import Region
 
 REGIONS: list[Region] = [
+    Region(id="cluj-napoca", name="Cluj-Napoca", land_cover="urban",
+           bbox=(23.55, 46.73, 23.68, 46.82)),
     Region(id="cluj-farmland", name="Transylvanian Plain (farmland)", land_cover="cropland",
            bbox=(23.95, 46.80, 24.05, 46.88)),
     Region(id="baragan-plain", name="Baragan Plain (farmland)", land_cover="cropland",

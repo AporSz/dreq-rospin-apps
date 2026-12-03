@@ -19,6 +19,7 @@ h1 { margin: 0; font-size: 1.7rem; letter-spacing: -0.02em; }
 .region small { grid-column: 2; color: #8da2c0; }
 .dot { width: 12px; height: 12px; border-radius: 50%; background: #65a30d; grid-row: span 2; }
 .dot.forest { background: #15803d; } .dot.wetland { background: #11a2d0; } .dot.cropland { background: #ca8a04; }
+.dot.urban { background: #64748b; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
 .panel { background: #0f1729; border: 1px solid #25324d; border-radius: 16px; padding: 14px; }
